@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos y entornos locales del proyecto
+*.parquet
+*.csv
+*.tsv
+*.arrow
+*.feather
+*.h5
+*.zip
+*.tar.gz
+*.csv.gz
+*.json
+*.jsonl
+data/
+datasets/
+raw/
+processed/
+parquet_hive/
+datos/
+datos_spotify/
+datos_limpios/
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
